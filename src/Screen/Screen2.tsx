@@ -22,7 +22,10 @@ function Screen2() {
         icon={<Ionicons name="eye" size={24} color="black" />}
       />
       <Text style={styles.textPass}> Forget Password? </Text>
-      <PressableComponent title="Login" onPress={() => {}} />
+      <PressableComponent
+        title="Login"
+        onPress={() => console.log("Button clicked!")}
+      />
       <IconHandler style={styles.icon} />
       <View style={styles.end}>
         <Text style={styles.textCreate}>Create an Account</Text>

@@ -1,5 +1,5 @@
-import Screen2 from "@/Screen/Screen2";
+import Screen4 from "../Screen/Screen4";
 
 export default function App() {
-  return <Screen2 />;
+  return <Screen4 />;
 }
