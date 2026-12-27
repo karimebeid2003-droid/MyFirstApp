@@ -1,25 +1,40 @@
-import { Pressable, StyleSheet, Text, View } from "react-native";
+import { Pressable, StyleSheet, Text } from "react-native";
 
-function PressableComponent({ title, onPress }) {
+type PressableComponentProps = {
+  title: string;
+  onPress: () => void;
+};
+
+function PressableComponent({ title, onPress }: PressableComponentProps) {
   return (
-    <View style={styles.container}>
-      <Pressable onPress={onPress} />
-      <Text style={styles.title}>{title} </Text>
-    </View>
+    <Pressable
+      accessibilityRole="button"
+      onPress={onPress}
+      android_ripple={{ color: "rgba(255, 255, 255, 0.25)" }}
+      style={({ pressed }) => [styles.container, pressed && styles.pressed]}
+    >
+      <Text style={styles.title}>{title}</Text>
+    </Pressable>
   );
 }
+
 export default PressableComponent;
+
 const styles = StyleSheet.create({
   container: {
-    flex: 1,
-    backgroundColor: "#F83758",
     position: "absolute",
-    top: 500,
+    bottom: 350,
+    alignSelf: "center",
     width: "80%",
-    height: "8%",
+    minHeight: 56,
     borderRadius: 12,
+    backgroundColor: "#F83758",
     alignItems: "center",
     justifyContent: "center",
+    overflow: "hidden",
+  },
+  pressed: {
+    opacity: 0.85,
   },
   title: {
     color: "#fff",

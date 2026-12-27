@@ -1,7 +1,11 @@
 import PhotoLogo from "@/components/ui/photo";
 import PressableComponent from "@/components/ui/Pressable";
+import { useNavigation } from "@react-navigation/native";
 import { StyleSheet, Text, View } from "react-native";
+
 function Screen3() {
+  const navigation = useNavigation();
+
   return (
     <View style={styles.container}>
       <PhotoLogo />
@@ -11,7 +15,7 @@ function Screen3() {
       <Text style={styles.text4}>Find it here, buy it now!</Text>
       <PressableComponent
         title="Get Started"
-        onPress={() => console.log("Button clicked!")}
+        onPress={() => navigation.navigate("Shop")}
       />
     </View>
   );

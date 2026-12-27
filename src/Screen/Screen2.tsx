@@ -1,9 +1,11 @@
 import IconHandler from "@/components/ui/Icons";
 import PressableComponent from "@/components/ui/Pressable";
 import Ionicons from "@expo/vector-icons/Ionicons";
+import { useNavigation } from "@react-navigation/native";
 import { StyleSheet, Text, View } from "react-native";
 import TextInputComponent from "../components/ui/TextInput";
 function Screen2() {
+  const navigation = useNavigation();
   return (
     <View style={styles.container}>
       <View style={styles.position}>
@@ -24,7 +26,7 @@ function Screen2() {
       <Text style={styles.textPass}> Forget Password? </Text>
       <PressableComponent
         title="Login"
-        onPress={() => console.log("Button clicked!")}
+        onPress={() => navigation.navigate("View")}
       />
       <IconHandler style={styles.icon} />
       <View style={styles.end}>

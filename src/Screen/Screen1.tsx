@@ -1,9 +1,13 @@
-import { StyleSheet, View } from "react-native";
+import { useNavigation } from "@react-navigation/native";
+import { StyleSheet, TouchableOpacity, View } from "react-native";
 import LogoInt from "../components/ui/LogoInt";
 function Screen1() {
+  const navigation = useNavigation();
   return (
     <View style={styles.container}>
-      <LogoInt />
+      <TouchableOpacity onPress={() => navigation.navigate("Login")}>
+        <LogoInt />
+      </TouchableOpacity>
     </View>
   );
 }
