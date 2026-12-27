@@ -9,7 +9,7 @@ type Props = {
   onToggleFavorite: (id: string) => void;
 };
 
-const formatPrice = (value: number) => `₦ ${value.toLocaleString("en-US")}`;
+const formatPrice = (value: number) => `EGP ${value.toLocaleString("en-US")}`;
 
 export default function ProductCard({
   product,

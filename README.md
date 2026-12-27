@@ -1,56 +1,47 @@
-# Welcome to your Expo app 👋
+# Stylish
 
-This is an [Expo](https://expo.dev) project created with [`create-expo-app`](https://www.npmjs.com/package/create-expo-app).
+A four-screen shopping app UI, built in React Native and Expo with TypeScript.
 
-## Get started
+I built this to practise React Native. The screens come from a shop app design and are implemented and styled to match it. The product data is mock data. There is no cart, no checkout, no API and no real login yet.
 
-1. Install dependencies
+## Screens
 
-   ```bash
-   npm install
-   ```
+| Screen | What it does |
+| --- | --- |
+| Splash | The Stylish logo. Tap it to continue |
+| Login | Email and password fields, social buttons, sign-up link. UI only, no authentication |
+| Onboarding | Full screen photo with the intro copy, then Get Started |
+| Shop | Greeting, promo carousel, category filter, two column product grid with favourites |
 
-2. Start the app
+## What works
 
-   ```bash
-   npx expo start
-   ```
+- Navigation between the four screens
+- Category filter: watches, clothes, bags, shoes
+- Favourite toggle on each product card
+- Promo carousel that snaps one card at a time
+- Product grid that resizes to the screen width
+- Accessibility labels and roles on the buttons
 
-In the output, you'll find options to open the app in a
+## Not built yet
 
-- [development build](https://docs.expo.dev/develop/development-builds/introduction/)
-- [Android emulator](https://docs.expo.dev/workflow/android-studio-emulator/)
-- [iOS simulator](https://docs.expo.dev/workflow/ios-simulator/)
-- [Expo Go](https://expo.dev/go), a limited sandbox for trying out app development with Expo
+- Login is UI only: no auth, no validation
+- Products are mock data in `src/data/shop.tsx`, no API
+- No product detail screen, no cart, no checkout
+- Menu, search and "See All" are placeholders
+- Favourites live in component state, so they reset when you leave the screen
+- No tests
 
-You can start developing by editing the files inside the **src/app** directory. This project uses [file-based routing](https://docs.expo.dev/router/introduction).
+## Stack
 
-## Get a fresh project
+React Native 0.88, Expo SDK 58, TypeScript, React Navigation stack, react-native-svg, @expo/vector-icons, @react-native-vector-icons.
 
-When you're ready, run:
+## Run it
 
 ```bash
-npm run reset-project
+npm install
+npx expo start
 ```
 
-This command will move the starter code to the **example** directory and create a blank **src/app** directory where you can start developing.
+Then scan the QR code with Expo Go on your phone. Press `a` for an Android emulator or `i` for the iOS simulator.
 
-### Other setup steps
-
-- To set up ESLint for linting, run `npx expo lint`, or follow our guide on ["Using ESLint and Prettier"](https://docs.expo.dev/guides/using-eslint/)
-- If you'd like to set up unit testing, follow our guide on ["Unit Testing with Jest"](https://docs.expo.dev/develop/unit-testing/)
-- Learn more about the TypeScript setup in this template in our guide on ["Using TypeScript"](https://docs.expo.dev/guides/typescript/)
-
-## Learn more
-
-To learn more about developing your project with Expo, look at the following resources:
-
-- [Expo documentation](https://docs.expo.dev/): Learn fundamentals, or go into advanced topics with our [guides](https://docs.expo.dev/guides).
-- [Learn Expo tutorial](https://docs.expo.dev/tutorial/introduction/): Follow a step-by-step tutorial where you'll create a project that runs on Android, iOS, and the web.
-
-## Join the community
-
-Join our community of developers creating universal apps.
-
-- [Expo on GitHub](https://github.com/expo/expo): View our open source platform and contribute.
-- [Discord community](https://chat.expo.dev): Chat with Expo users and ask questions.
+Product photos load from Wikimedia Commons, so the app needs an internet connection.

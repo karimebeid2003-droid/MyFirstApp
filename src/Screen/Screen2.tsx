@@ -27,6 +27,7 @@ function Screen2() {
       <PressableComponent
         title="Login"
         onPress={() => navigation.navigate("View")}
+        style={styles.loginButton}
       />
       <IconHandler style={styles.icon} />
       <View style={styles.end}>
@@ -80,6 +81,10 @@ const styles = StyleSheet.create({
     position: "absolute",
     top: 430,
     right: 40,
+  },
+  loginButton: {
+    position: "absolute",
+    top: 460,
   },
   container2: {
     flex: 1,

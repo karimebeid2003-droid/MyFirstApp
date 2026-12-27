@@ -32,7 +32,11 @@ export default function App() {
             headerShown: false,
           }}
         />
-        <Stack.Screen name="Shop" component={Screen4} />
+        <Stack.Screen
+          name="Shop"
+          component={Screen4}
+          options={{ headerShown: false }}
+        />
       </Stack.Navigator>
     </NavigationContainer>
   );
