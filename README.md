@@ -4,6 +4,16 @@ A four-screen shopping app UI, built in React Native and Expo with TypeScript.
 
 I built this to practise React Native. The screens come from a shop app design and are implemented and styled to match it. The product data is mock data. There is no cart, no checkout, no API and no real login yet.
 
+## Screenshots
+
+| Splash | Login |
+| --- | --- |
+| <img src="screenshots/splash.jpg" width="240" /> | <img src="screenshots/login.jpg" width="240" /> |
+
+| Onboarding | Shop |
+| --- | --- |
+| <img src="screenshots/onboarding.jpg" width="240" /> | <img src="screenshots/shop.jpg" width="240" /> |
+
 ## Screens
 
 | Screen | What it does |
