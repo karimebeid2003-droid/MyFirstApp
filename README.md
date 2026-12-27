@@ -6,13 +6,9 @@ I built this to practise React Native. The screens come from a shop app design a
 
 ## Screenshots
 
-| Splash | Login |
-| --- | --- |
-| <img src="screenshots/splash.jpg" width="240" /> | <img src="screenshots/login.jpg" width="240" /> |
-
-| Onboarding | Shop |
-| --- | --- |
-| <img src="screenshots/onboarding.jpg" width="240" /> | <img src="screenshots/shop.jpg" width="240" /> |
+| Splash | Login | Onboarding |
+| --- | --- | --- |
+| <img src="screenshots/splash.jpg" width="220" /> | <img src="screenshots/login.jpg" width="220" /> | <img src="screenshots/onboarding.jpg" width="220" /> |
 
 ## Screens
 
