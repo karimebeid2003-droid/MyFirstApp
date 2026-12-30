@@ -4,7 +4,7 @@ import Ionicons from "@expo/vector-icons/Ionicons";
 import { useNavigation } from "@react-navigation/native";
 import { StyleSheet, Text, View } from "react-native";
 import TextInputComponent from "../components/ui/TextInput";
-function Screen2() {
+function Login() {
   const navigation = useNavigation();
   return (
     <View style={styles.container}>
@@ -37,7 +37,7 @@ function Screen2() {
     </View>
   );
 }
-export default Screen2;
+export default Login;
 
 const styles = StyleSheet.create({
   container: {

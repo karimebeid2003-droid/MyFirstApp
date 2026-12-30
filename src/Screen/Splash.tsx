@@ -10,7 +10,7 @@ type RootStackParamList = {
   Shop: undefined;
 };
 
-function Screen1() {
+function Splash() {
   const navigation = useNavigation<StackNavigationProp<RootStackParamList>>();
 
   useEffect(() => {
@@ -28,7 +28,7 @@ function Screen1() {
     </View>
   );
 }
-export default Screen1;
+export default Splash;
 const styles = StyleSheet.create({
   container: {
     flex: 1,

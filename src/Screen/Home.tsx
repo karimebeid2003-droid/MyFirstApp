@@ -34,7 +34,7 @@ const PROMOS: Promo[] = [
   },
 ];
 
-function Screen4() {
+function Home() {
   const [categoryId, setCategoryId] = useState<CategoryId>("watches");
   const [favoriteIds, setFavoriteIds] = useState<string[]>([]);
   const insets = useSafeAreaInsets();
@@ -117,7 +117,7 @@ function Screen4() {
   );
 }
 
-export default Screen4;
+export default Home;
 
 const styles = StyleSheet.create({
   container: { flex: 1, backgroundColor: "#FFFFFF" },

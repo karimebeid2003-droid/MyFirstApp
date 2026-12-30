@@ -2,7 +2,7 @@ import PressableComponent from "@/components/ui/Pressable";
 import { useNavigation } from "@react-navigation/native";
 import { Image, StyleSheet, Text, View } from "react-native";
 
-function Screen3() {
+function Onboarding() {
   const navigation = useNavigation();
 
   return (
@@ -24,7 +24,7 @@ function Screen3() {
     </View>
   );
 }
-export default Screen3;
+export default Onboarding;
 const styles = StyleSheet.create({
   container: {
     flex: 1,
